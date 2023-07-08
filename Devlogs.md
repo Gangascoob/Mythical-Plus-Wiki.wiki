@@ -1,0 +1,1 @@
+This page will contain written devlogs taking place throughout development, showcasing the game's features and progress.
