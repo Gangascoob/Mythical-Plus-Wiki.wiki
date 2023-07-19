@@ -18,6 +18,8 @@ The protector is the classic heavy-plate, sword and shield tank. This class uses
 
 **Slash** - Attack targets in front of you with your sword.
 
+**Shield Swipe (Utility)** - Swipe in front of you with your shield, knocking over (stunning) enemies for a short duration.
+
 **Grit (Ultimate Defensive)** - Grit your teeth together, ignoring (or greatly reducing) all damage for a short duration. Long Cooldown. 
 
 
@@ -35,7 +37,7 @@ Leafcallers, mystical healers with a deep bond to nature, draw on the botanical 
 
 **Poison Dart** - Shoot forward a dart containing poisons, dealing damage to the first enemy target it hits, and leaving a small damage-over-time on them. Consumes a small amount of your poison pouch.
 
-**Leaf Pile** - Throw down a pile of leaves, slowing enemy movement by 50%. Reactivate to explode the leaves upwards, stunning enemies for x seconds.
+**Leaf Pile (Utility)** - Throw down a pile of leaves, slowing enemy movement by 50%. Reactivate to explode the leaves upwards, stunning enemies for x seconds.
 
 **Herbal Spray** - Spray a mist of herbs in a wide arc, healing all allies hit for x healing and leaving a small HoT on them. Consumes a larger amount (3x) of your herbal pouch.
 
