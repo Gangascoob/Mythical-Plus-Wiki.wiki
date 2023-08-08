@@ -29,12 +29,14 @@ Objectives are essentially exploration + battle, potentially obtaining increasin
 # Gameplay
 
 ## World
+Planned to be semi-open world (may contain some instanced content depending on design direction). 
 
 ## Landscape
 
 ## Object types
 
 ## NPC types
+Current plans account for enemy NPCs (see Enemies section of wiki) and a single friendly NPC for class selection. Further friendly NPCs may be introduced further down the line for fleshing out the world.
 
 ## Item/Loot Systems
 
