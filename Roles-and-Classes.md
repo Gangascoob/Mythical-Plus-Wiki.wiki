@@ -23,6 +23,9 @@ The protector is the classic heavy-plate, sword and shield tank. This class uses
 **Grit (Ultimate Defensive)** - Grit your teeth together, ignoring (or greatly reducing) all damage for a short duration. Long Cooldown. 
 
 ## Templar
+
+### Abilities
+
 **Holy Purpose (Passive)** - Some of your abilities apply [**Searing Light**] to enemies dealing damage over time. You heal for an amount of this damage and every enemy afflicted with [**Searing Light**] also grants you damage.
 
 **Cleave** - Slash all enemies in front of you, applying [**Searing Light**] to all enemies hit.
