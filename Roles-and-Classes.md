@@ -22,6 +22,18 @@ The protector is the classic heavy-plate, sword and shield tank. This class uses
 
 **Grit (Ultimate Defensive)** - Grit your teeth together, ignoring (or greatly reducing) all damage for a short duration. Long Cooldown. 
 
+## Templar
+**Holy Purpose (Passive)** - Some of your abilities apply [**Searing Light**] to enemies dealing damage over time. You heal for an amount of this damage and every enemy afflicted with [**Searing Light**] also grants you damage.
+
+**Cleave** - Slash all enemies in front of you, applying [**Searing Light**] to all enemies hit.
+
+**Flurry** - Become stationary and unleash a flurry of attacks hitting all enemies in front of you and applying [**Searing Light**].
+
+**Divine Toll** - Cast judgement on all enemies affected by your [**Searing Light**], dealing the full [**Searing Light**] damage instantly and removing it's effect. Heal for a percentage of damage done by this ability.
+
+** Light's Vigilance** - Stand your ground against anyone who opposes you, dealing damage on cast and decreases your damage taken by [X%]. This effect is increased by the amount of targets hit, if only one target is hit also increase damage done by [X%] (This effect is lost if more than 2 enemies are within your vicinity).
+
+**Holy Chain** - Conjure a holy chain and throw it forwards, stopping at the first enemy hit dealing damage to your main target and slowing all enemies within X meters, press the ability again to drag yourself towards your target and stunning all enemies close to your main target.
 
 # Healer Classes
 
