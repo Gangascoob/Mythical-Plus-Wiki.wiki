@@ -14,6 +14,6 @@ C H I C K E N
 
 ### Abilities
 
-** Peck ** - Pecks the target for X damage.
+**Peck** - Pecks the target for X damage.
 
-** Cry for Help ** - Raff cries out for help, grabbing the attention of all nearby Raffs.
+**Cry for Help** - Raff cries out for help, grabbing the attention of all nearby Raffs.
