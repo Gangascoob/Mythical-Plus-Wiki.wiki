@@ -12,7 +12,7 @@ These are the simplest of enemies to defeat, dying in just a handful of hits and
 
 D E M O N  C H I C K E N 
 
-###Stats
+### Stats
 
 ### Abilities
 
