@@ -34,3 +34,8 @@ A once peaceful race, the Gillmen became aggressive and territorial following th
 It is not known why the rise of The Impassables caused such a sudden change in behaviour, but it is rumoured that the Gillmen begun to worship a new Deity shortly after.
 
 Having lost their battle against the Grignians, the Gillmen retreated into the swamps where they can still be found. On occasion they will venture out of the swamps to launch assaults on small farms, but have yet to make an attempt on the city.
+
+
+# Historical Events
+
+## The Rise of the Impassables
