@@ -25,3 +25,12 @@ The raff family is broad and hosts a multitude of different mutations, mainly ch
 #### Domesticated Raff
 
 Domesticated raffs are smaller raffs that has been domesticated since long ago. Caught at a young age they had their demon horn cut off, making them quite docile. But do not think they won't retaliate once threatened!
+
+
+## Gillmen
+
+A once peaceful race, the Gillmen became aggressive and territorial following the rise of The Impassables. From previously respecting and even aiding the human citizens of these lands, the Gillmen launched a co-ordinated assault upon these farmlands seemingly out of nowhere. These assaults gave rise to the Grignian Front and thus the City of Grignia.
+
+It is not known why the rise of The Impassables caused such a sudden change in behaviour, but it is rumoured that the Gillmen begun to worship a new Deity shortly after.
+
+Having lost their battle against the Grignians, the Gillmen retreated into the swamps where they can still be found. On occasion they will venture out of the swamps to launch assaults on small farms, but have yet to make an attempt on the city.
