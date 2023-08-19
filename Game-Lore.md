@@ -1,6 +1,22 @@
-## Beastiary
+# Zones
 
-### Raff
+## Grignia (City)
+
+The city of Grignia emerged from the humblest of beginnings. Once, the land it now stands upon was worked by diligent farmers who understood the value of unity and resilience. Facing a formidable and deadly uprising of the Gillmen, these farmers banded together, driven by a shared determination to protect their families, their homes and the lives they had built.
+
+Amidst the chaos of battle, these ordinary farmers displayed extraordinary courage and resourcefulness. With pitchforks and plows transformed into weapons, they managed to repel the Gillmen and hold their ground. Inspired by their triumph and the bonds forged in the crucible of conflict, they chose to build a more secure future by fortiying their settlement into a stronghold.
+
+Over time, what once was a makeshift defense transformed into the foundations of Grignia. The walls they erected with sweat and blood became the city's protective embrace, while the fields they once tilled grew into bustling marketplaces and lively streets. The spirit of unity that carried them through the darkest hours remained woven into the very fabric of Grignia's society, giving rise to a closeknit comunity that thrived through cooperation and mutual support.
+
+The stories of those farmers-turned-founders still echo through the generations, reminding the people of Grignia that even in the face of dire adversity, strength can be drawn from the bonds between kindred spirits. It's a reminder that the city's foundations are built not just upon stone and mortar, but upon the unyielding resolve of those who refused to be crushed by the weight of their challenges.
+
+Every year, on the anniversary of their victory over the Gillmen, the city hosts festivities in celebration. These involve large parades, consumption of vast quantities of alcohol and joyful music throughout the streets.
+
+
+
+# Beastiary
+
+## Raff
 
 Raffs are the most basic demon animal of [Insert World Name]. They live in packs and produce at a fast rate. Fighting a raff is in most cases not a dangerous task, especially not the smaller ones. However, raffs tend to travel in packs and when agitated they call out for assistance. They are inherently hostile creatures. Their main source of food is meat, hunting smaller animals or catching fish in freshwater.
 
