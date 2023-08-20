@@ -5,7 +5,7 @@ Mythical Plus is an in-development online co-op game for (4/5) players, where yo
 ## Meet the Developers
 
 ### Scorpie
-Some 26-year old random Swedish guy with a unhealthy interest in coding and games. Been playing games since I was 5 years old, with a 18 year long career in WoW(Still not good at the game). Currently working as a fulltime fullstack developer at a consultant firm in Sweden. Mostly been playing online games, especially in the MMORPG genre, but also competitive games like League of Legends and some casual RPGs like the Fable series and Witcher.
+Some 26-year old random Swedish guy with an unhealthy interest in coding and games. Been playing games since I was 5 years old, with a 18 year long career in WoW(Still not good at the game). Currently working as a fulltime fullstack developer at a consultant firm in Sweden. Mostly been playing online games, especially in the MMORPG genre, but also competitive games like League of Legends and some casual RPGs like the Fable series and Witcher.
 
 ### Griggy
 A Scotland-based 26-year old with a 21-year passion for games. Soon to be graduating with an MDes in Games Design & Development studying under the Scottish BAFTA winning developer Amicable Animal, Griggy has grown up with a deep love for RPG-style games such as Legend of Zelda: Ocarina of Time, Fable: The Lost Chapters, and - most importantly - World of Warcraft.
