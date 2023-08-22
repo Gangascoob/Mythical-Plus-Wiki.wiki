@@ -56,5 +56,5 @@ The world's inhabitants were left in awe, fear, and bewilderment. The cosmologis
 
 The civilizations that once thrived now faced insurmountable challenges. Cut-off from one another by the newly formed mountains, they were forced to adapt to the new realities. Trade routes were abandoned, cities relocated, and entire ways of life transformed. The Impassables, once seen as a harbinger of doom, also held within them untold resources and unexplored mysteries. Adventurers, scholars, and explorers set out to scale their towering heights, hoping to unveil the truth behind the enigma. None have ever returned.
 
-The peaceful balance that once hung over Snortopia has now fallen apart, with once peaceful tribes becoming violent and aggressive. Rumours have spread across the lands of a new Deity being worshipped, but no real evidence has been found for its existence.
+The peaceful balance that once hung over Snortopia has now fallen apart, with once peaceful tribes becoming violent and aggressive. Rumours spread across the lands of a new Deity being worshipped soon after the event, but no real evidence has been found for its existence beyond a few shrines and hearsay.
 
