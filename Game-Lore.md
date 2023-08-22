@@ -39,3 +39,22 @@ Having lost their battle against the Grignians, the Gillmen retreated into the s
 # Historical Events
 
 ## The Rise of the Impassables
+
+Long ago, a cataclysmic event known across the lands as "The Rise of the Impassables" shook the lands of Snortopia (pls change this). This event, shrouded in mystery, forever altered the landscape of Snortopia and reshaped the destiny of its inhabitants.
+
+In the centuries before the event, the world was a realm of harmonious equilibrium, with rolling hills, serene valleys, and expansive plains. The civilizations of this era thrived in the balance between nature and progress, respecting the delicate equilibrium that had endured for generations.
+
+However, an unprecedented event of immense magnitude shattered this balance forever. One fateful day, as the sun hung low on the horizon and a tranquil breeze whispered through the lands, a low rumble erupted from deep within the heart of the Earth. It started as a subtle vibration, easily dismissed by those who first sensed it. But soon, the ground began to tremble with increasing intensity, and fear gripped the hearts of all who witnessed the initial tremors.
+
+In the span of mere hours, colossal mountain ranges emerged from the very depths of the planet, defying all laws of geology and physics. Towering peaks, their summits hidden in the clouds, rose majestically where once there had been only fertile valleys. The mountains, aptly named "The Impassables," stretched across the centre of Snortopia, cleaving through once-continuous landscapes and disrupting trade routes, cities, and ecosystems. It is not known what happened to the lands to the north, as no living soul has managed to cross the Impassables.
+
+The Impassables were not the only mountains to rise that day - a range of smaller peaks stretched their way down to the southern coast, almost separating Grignia Fields from the rest of Snortopia. This smaller range has become known as 'The Spine', due to its geographical location and winding nature.
+
+The Rising of the Impassables was accompanied by a cacophony of earth-shaking roars that echoed across the land. Entire forests were uprooted, rivers diverted, and settlements buried under the weight of this geological upheaval. One settlement, now known as Upville, laid directly on The Spine's route. This village's inhabitants were spared though, with Upville simply being lifted with the mountains. This settlement now serves as a passageway from Grignia Fields to Snorlando(change), with a series of wooden lifts being used to transport travellers up and down the mountainside. 
+
+The world's inhabitants were left in awe, fear, and bewilderment. The cosmologists, geologists, and scholars of the time could offer no rational explanation for the cataclysm. Was it the wrath of the gods, a cosmic alignment, or some long-forgotten arcane force awakening? As months passed, new questions arose: Were the mountains sentient, living embodiments of the Earth's spirit? 
+
+The civilizations that once thrived now faced insurmountable challenges. Cut-off from one another by the newly formed mountains, they were forced to adapt to the new realities. Trade routes were abandoned, cities relocated, and entire ways of life transformed. The Impassables, once seen as a harbinger of doom, also held within them untold resources and unexplored mysteries. Adventurers, scholars, and explorers set out to scale their towering heights, hoping to unveil the truth behind the enigma. None have ever returned.
+
+The peaceful balance that once hung over Snortopia has now fallen apart, with once peaceful tribes becoming violent and aggressive. Rumours have spread across the lands of a new Deity being worshipped, but no real evidence has been found for its existence.
+
