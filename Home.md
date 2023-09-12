@@ -1,6 +1,6 @@
 # Welcome to the Mythical Plus Wiki!
 
-Mythical Plus is an in-development online co-op game for (4/5) players, where you work together to take down large groups of difficult enemies and complex bosses (within a time limit? idk). Players can choose between a variety of roles and classes - however there is a 1-player cap on each class to ensure that the group co-ordinates class choices to make the most of their strengths.
+Mythical Plus is an in-development high fantasy online game.
 
 ## Meet the Developers
 
