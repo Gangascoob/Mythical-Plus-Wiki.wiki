@@ -3,7 +3,7 @@
 
 # Target Platform and Engine
 The game is being developed for PC with only PC in mind. No console ports as of this time.
-The engine used for this project is Godot 4.
+The engine used for this project is Godot 4.1.
 
 # Formal/Dramatic Elements
 
